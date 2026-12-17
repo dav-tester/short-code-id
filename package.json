@@ -1,0 +1,30 @@
+{
+  "name": "short-code-id",
+  "version": "1.6.0",
+  "description": "Short random identifiers with configurable alphabets, plus number encoding",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "lib/"
+  ],
+  "keywords": [
+    "id",
+    "short-id",
+    "nanoid",
+    "base32",
+    "base58",
+    "random",
+    "slug"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dav-tester/short-code-id.git"
+  },
+  "author": "dav-tester"
+}
